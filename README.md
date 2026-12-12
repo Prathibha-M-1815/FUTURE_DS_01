@@ -60,6 +60,20 @@ FUTURE_DS_01/
 - Top 10 products by sales
 - Interactive Region, Category, and Date slicers
 
+## Power BI Dashboard Preview
+
+![Sales Performance Dashboard](images/sales_dashboard.png)
+
+## Python Analysis Visualizations
+
+![Category Sales](images/category_sales.png)
+
+![Monthly Revenue Trend](images/monthly_revenue_trend.png)
+
+![Regional Sales](images/regional_sales.png)
+
+![Top Products](images/top_products.png)
+
 ## How to Run
 
 1. Clone this repository.
